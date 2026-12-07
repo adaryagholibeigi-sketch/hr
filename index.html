@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111329"><meta name="description" content="MedEx — یادگیری هوشمند، مرور هدفمند، آمادگی برای امتحان">
+<title>MedEx | یادگیری هوشمند پزشکی</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar"><button class="brand" data-page="home" aria-label="صفحه اصلی"><span class="brand-mark">M<span>+</span></span><span><b>MedEx</b><small>یادگیری هوشمند پزشکی</small></span></button><div class="top-actions"><label class="searchbox"><span>⌕</span><input id="globalSearch" placeholder="جست‌وجو در مباحث و محتوا…" aria-label="جست‌وجو"></label><button class="icon-btn" id="settingsBtn" title="تنظیمات">⚙</button></div></header>
+  <div class="storage-notice"><span>⚠</span><span>پیشرفت شما در همین مرورگر ذخیره می‌شود؛ با پاک‌کردن داده‌های سایت یا تغییر دستگاه ممکن است از دست برود.</span><button id="dismissNotice" aria-label="بستن هشدار">×</button></div>
+  <main id="view" tabindex="-1"></main>
+  <footer><span class="footer-mark">M+</span><b>MedEx Team</b><span>یادگیری هوشمند، مرور هدفمند</span><a href="#" data-page="home">صفحهٔ اصلی</a></footer>
+</div>
+<button id="backButton" class="floating-back hidden" aria-label="بازگشت">← <span>بازگشت</span></button>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
